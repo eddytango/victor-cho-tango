@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VICTOR CHO</title>
-<meta name="claude:search" content="첫 슬라이드에 수상 배지가, 수업 소개 위에 수상 숫자 띠가 있다. 강사의 대회 수상 경력(문디알 결선 3회 등)이 연도별로 정리되어 있다. 홍대에서 탱고를 가르치는 강사의 한 페이지 홍보 홈페이지로, Bootstrap 5 공식 Carousel 예제와 같은 모습이다. 어두운 상단 메뉴, 캡션과 버튼이 있는 전체 폭 슬라이드, 원형 그림이 있는 3열 수업 소개(대회 실전, 걷기·안기, 피구라), 좌우가 번갈아 놓인 강사 소개·시간표와 연락처, 맨 위로 링크가 있는 푸터가 있다. 강사 영문 이름 VICTOR CHO와 Tango for Real 문구, 크림 바탕에 레드 버튼, 딥 블루 강사 소개 띠, 오렌지와 스카이블루 포인트와 탱고 커플 일러스트, 강사 소개 슬라이드가 있고, 버튼으로 한국어·중국어·일본어를 바꿔 볼 수 있다. 댄스 학원 랜딩 페이지.">
+<meta name="claude:search" content="첫 슬라이드에 수상 배지가, 수업 소개 위에 수상 숫자 띠가 있다. 강사의 대회 수상 경력(문디알 결선 3회 등)이 연도별로 정리되어 있다. 홍대에서 탱고를 가르치는 강사의 한 페이지 홍보 홈페이지로, Bootstrap 5 공식 Carousel 예제와 같은 모습이다. 어두운 상단 메뉴, 캡션과 버튼이 있는 전체 폭 슬라이드, 원형 그림이 있는 3열 수업 소개(대회 실전, 걷기·안기, 피구라), 좌우가 번갈아 놓인 강사 소개·시간표와 연락처, 맨 위로 링크가 있는 푸터가 있다. 강사 영문 이름 VICTOR CHO와 Tango for Real 문구, 갈색에서 골드로 번지는 빛 배경에 반투명 다크브라운 패널, 골드 버튼, 와인 레드 슬라이드와 강사 소개 띠, 탱고 커플 일러스트, 강사 소개 슬라이드가 있고, 버튼으로 한국어·중국어·일본어를 바꿔 볼 수 있다. 댄스 학원 랜딩 페이지.">
 <script>document.documentElement.setAttribute('data-bs-theme','light')</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,14 +15,14 @@
 /* VOICE everyday: a bright, welcoming tango academy page in Bootstrap's Carousel example layout
    IDEA Modern Buenos Aires: warm alabaster paper, terracotta-crimson calls to action, midnight-navy trust sections
    PICTURE navy carousel slides with the tango couple, the teacher photo and a dance card
-   COLOUR the person's palette: cream #FCF1D2 ground, red #D33924 CTA, deep blue #16586A (from sky #46B5CC) bands, orange #F4941E accent
+   COLOUR the person's palette: cream #FCF1D2 ground, red #D33924 CTA, deep blue #3A1408 (from sky #46B5CC) bands, orange #F4941E accent
    TYPE Pretendard text, Gowun Dodum headings, Cinzel for the English name, Great Vibes for "Tango for Real"
    LAYOUT example order: navbar, carousel, 3 class cards, featurettes (teacher on a navy band), contact, footer */
 
 /* ---------- 테마 A: 모던 부에노스아이레스 ---------- */
 :root{
   --tg-bg:#FCF1D2;--tg-surface:#FFF8E6;--tg-primary:#D33924;--tg-primary-hover:#B52E1C;--tg-sky:#46B5CC;--tg-ink-strong:#B52E1C;
-  --tg-navy:#16586A;--tg-gold:#F4941E;--tg-heading:#222021;--tg-text:#5C5755;--tg-line:#EBD9AE;
+  --tg-navy:#3A1408;--tg-gold:#F4941E;--tg-heading:#222021;--tg-text:#5C5755;--tg-line:#EBD9AE;
   --tg-lv-basic:#46B5CC;--tg-lv-mid:#F4941E;--tg-lv-special:#D33924;
   --bs-body-bg:var(--tg-bg);--bs-body-color:var(--tg-text);--bs-emphasis-color:var(--tg-heading);--bs-secondary-color:var(--tg-text);
   --bs-border-color:var(--tg-line);--bs-heading-color:var(--tg-heading);--bs-link-color:var(--tg-ink-strong);--bs-link-hover-color:var(--tg-primary-hover);
@@ -146,6 +146,46 @@ html:lang(zh-Hans) body{font-family:"Noto Sans SC","Noto Sans KR",system-ui,sans
 html:lang(ja) body{font-family:"Noto Sans JP","Noto Sans KR",system-ui,sans-serif;word-break:normal;line-break:strict}
 .lang-switch .btn{min-height:40px;font-size:.875rem}
 .lang-switch .btn[aria-pressed=true]{background:var(--tg-gold);border-color:var(--tg-gold);color:var(--tg-heading)}
+
+/* ---------- 골드 & 와인 시안 (사용자 이미지 2장: 브라운→골드 빛, 골드→버건디) ---------- */
+:root{
+  --tg-bg:#FFF3D6;--tg-surface:rgba(34,11,5,.7);--tg-primary:#F2C14E;--tg-primary-hover:#FFD772;--tg-ink-strong:#F2C14E;
+  --tg-navy:#2A0E06;--tg-gold:#F2C14E;--tg-heading:#FFF3D6;--tg-text:#EEDCBC;--tg-line:rgba(242,193,78,.28);
+  --tg-lv-basic:#E9C46A;--tg-lv-mid:#F08A2C;--tg-lv-special:#C42A3A;
+  --bs-body-bg:#2A0E06;--bs-secondary-color:#E9C98A;--bs-link-color-rgb:242,193,78;--bs-link-hover-color-rgb:255,215,114;color-scheme:dark}
+body{background:transparent}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(rgba(24,7,2,.18),rgba(24,7,2,.18)),#3a1606 url(img/bg-gold.jpg) center/cover no-repeat}
+.btn-primary{--bs-btn-color:#2A0E06;--bs-btn-hover-color:#2A0E06;--bs-btn-active-color:#2A0E06;--bs-btn-active-bg:#D9A93A;--bs-btn-active-border-color:#D9A93A;--bs-btn-focus-shadow-rgb:242,193,78;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+:focus-visible{outline-color:#FFE9A8}
+.navbar-tg{background:rgba(32,9,4,.92)!important;backdrop-filter:blur(8px);border-bottom:2px solid var(--tg-gold)}
+.navbar-tg .nav-link{color:rgba(255,243,214,.88)}
+.carousel-item{background:#3d0a0a url(img/bg-wine.jpg) center/cover no-repeat}
+.carousel-item::before{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(26,4,4,.6),rgba(26,4,4,0) 65%)}
+.carousel-item::after{background:linear-gradient(90deg,#7A0F1C,var(--tg-gold),#F08A2C)}
+.carousel-caption{text-shadow:0 2px 12px rgba(0,0,0,.45)}
+.carousel-caption .btn{text-shadow:none}
+.hero-badge a{background:rgba(26,4,4,.45)}
+.hero-badge a:hover{background:rgba(26,4,4,.65)}
+.stats-band,.cls-card,#schedule,#contact{backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.stats-band{background:var(--tg-surface);box-shadow:0 0 0 100vmax var(--tg-surface);border-color:var(--tg-line)}
+.stat-num{color:var(--tg-gold)}
+.cls-card{box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.cls .when b,.cls h2,.cls .day-label{color:var(--tg-heading)}
+#schedule,#contact{background:var(--tg-surface);border:1px solid var(--tg-line);border-radius:20px;padding:2rem 1.25rem;margin-inline:0;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+@media(min-width:768px){#schedule,#contact{padding:2.5rem}}
+#schedule .featurette-heading,#contact .featurette-heading{margin-top:0}
+html{background:#2A0E06}
+.featurette-divider{border-color:transparent}
+.feat-img{background:transparent}
+.teacher-band{background:transparent;box-shadow:none;clip-path:none;position:relative;isolation:isolate}
+.teacher-band::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);z-index:-1;background:#3d0a0a url(img/bg-wine-band.jpg) center/cover no-repeat}
+.teacher-band .lead,.teacher-band .placeholder-note{color:rgba(255,243,214,.92)!important}
+.award-hl{background:rgba(26,4,4,.4)}
+.award-year{border-top-color:rgba(255,243,214,.22)}
+.res span{background:rgba(26,4,4,.45)}
+.res span.win{background:var(--tg-gold);color:#2A0E06}
+.site-footer{background:rgba(26,7,3,.94);border-top:4px solid var(--tg-gold)}
+.lang-switch .btn[aria-pressed=true]{color:#2A0E06}
 </style>
 </head>
 <body>
@@ -186,7 +226,7 @@ html:lang(ja) body{font-family:"Noto Sans JP","Noto Sans KR",system-ui,sans-seri
         <svg class="slide-art scene art-right" viewBox="0 0 600 500" preserveAspectRatio="xMidYMax meet" role="img" aria-label="스포트라이트 아래에서 탱고를 추는 커플 일러스트" data-i18n-aria="aScene">
     <defs>
       <linearGradient id="cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3dfa8" stop-opacity=".55"/><stop offset="1" stop-color="#f3dfa8" stop-opacity="0"/></linearGradient>
-      <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f6e80"/><stop offset="1" stop-color="#0f4250"/></linearGradient>
+      <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a1612"/><stop offset="1" stop-color="#260704"/></linearGradient>
       <radialGradient id="pool" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#e9cf8a" stop-opacity=".55"/><stop offset="1" stop-color="#e9cf8a" stop-opacity="0"/></radialGradient>
       <linearGradient id="dress" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E0553F"/><stop offset="1" stop-color="#D33924"/></linearGradient>
       <linearGradient id="suit" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0d0d0d"/><stop offset="1" stop-color="#2a2a2a"/></linearGradient>
@@ -198,7 +238,7 @@ html:lang(ja) body{font-family:"Noto Sans JP","Noto Sans KR",system-ui,sans-seri
     </g>
     <polygon points="270,0 330,0 470,470 130,470" fill="url(#cone)"/>
     <path d="M0 400 L600 400 L600 500 L0 500Z" fill="url(#floor)"/>
-    <g stroke="#2a7f93" stroke-width="2" opacity=".6"><path d="M60 400 L-40 500M150 400 L100 500M240 400 L225 500M330 400 L350 500M420 400 L475 500M510 400 L600 500"/></g>
+    <g stroke="#9a4a1c" stroke-width="2" opacity=".6"><path d="M60 400 L-40 500M150 400 L100 500M240 400 L225 500M330 400 L350 500M420 400 L475 500M510 400 L600 500"/></g>
     <ellipse cx="300" cy="440" rx="200" ry="34" fill="url(#pool)"/>
     <ellipse cx="300" cy="444" rx="120" ry="12" fill="#000000" opacity=".55"/>
     <g class="sway">
@@ -808,7 +848,7 @@ const t=k=>(I18N[k]&&(I18N[k][lang]||I18N[k].ko))||k;
 /* ---------- 콘텐츠 데이터 (문구는 위 사전의 키) ---------- */
 const classes=[
   {n:3,day:'tue',icon:'figura',color:'var(--tg-lv-mid)',on:'#222021',time:'7:30 ~ 9:00 PM',venue:'vOcho',addr:'aOcho'},
-  {n:2,day:'sat',icon:'abrazo',color:'var(--tg-lv-basic)',on:'#16323a',time:'3:00 ~ 4:30 PM',venue:'vPista',addr:'aPista'},
+  {n:2,day:'sat',icon:'abrazo',color:'var(--tg-lv-basic)',on:'#2A0E06',time:'3:00 ~ 4:30 PM',venue:'vPista',addr:'aPista'},
   {n:1,day:'sun',icon:'trophy',color:'var(--tg-lv-special)',on:'#ffffff',time:'3:00 ~ 6:00 PM',venue:'vOcho',addr:'aOcho'}
 ];
 const schedule=[
@@ -817,9 +857,9 @@ const schedule=[
   {day:'sun',time:'15:00–18:00',cls:1,venue:'vOcho'}
 ];
 const icons={
-  figura:'<path d="M70 70 C 40 40, 40 24, 70 28 C 100 24, 100 40, 70 70 C 40 100, 40 116, 70 112 C 100 116, 100 100, 70 70Z" fill="none" stroke="#16586A" stroke-width="6" stroke-linejoin="round" transform="rotate(90 70 70)"/><circle cx="28" cy="70" r="7" fill="#D33924"/><circle cx="112" cy="70" r="7" fill="#FCF1D2"/>',
-  abrazo:'<circle cx="56" cy="42" r="12" fill="#16586A"/><circle cx="84" cy="42" r="12" fill="#FFFFFF"/><path d="M40 112 C40 80 50 62 66 62" fill="none" stroke="#16586A" stroke-width="10" stroke-linecap="round"/><path d="M100 112 C100 80 90 62 74 62" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/><path d="M44 80 C60 70 80 70 96 80" fill="none" stroke="#16586A" stroke-width="6" stroke-linecap="round"/>',
-  trophy:'<path d="M46 34 H94 V54 a24 24 0 0 1 -48 0Z" fill="#FCF1D2"/><path d="M46 40 H34 a12 14 0 0 0 14 22 M94 40 H106 a12 14 0 0 1 -14 22" fill="none" stroke="#FCF1D2" stroke-width="5"/><rect x="64" y="76" width="12" height="16" fill="#FCF1D2"/><rect x="50" y="92" width="40" height="12" rx="3" fill="#16586A"/><path d="M70 42 l3.5 7 l7.5 1 l-5.5 5 l1.5 7.5 l-7 -4 l-7 4 l1.5 -7.5 l-5.5 -5 l7.5 -1Z" fill="#F4941E"/>'
+  figura:'<path d="M70 70 C 40 40, 40 24, 70 28 C 100 24, 100 40, 70 70 C 40 100, 40 116, 70 112 C 100 116, 100 100, 70 70Z" fill="none" stroke="#3A1408" stroke-width="6" stroke-linejoin="round" transform="rotate(90 70 70)"/><circle cx="28" cy="70" r="7" fill="#D33924"/><circle cx="112" cy="70" r="7" fill="#FCF1D2"/>',
+  abrazo:'<circle cx="56" cy="42" r="12" fill="#3A1408"/><circle cx="84" cy="42" r="12" fill="#FFFFFF"/><path d="M40 112 C40 80 50 62 66 62" fill="none" stroke="#3A1408" stroke-width="10" stroke-linecap="round"/><path d="M100 112 C100 80 90 62 74 62" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/><path d="M44 80 C60 70 80 70 96 80" fill="none" stroke="#3A1408" stroke-width="6" stroke-linecap="round"/>',
+  trophy:'<path d="M46 34 H94 V54 a24 24 0 0 1 -48 0Z" fill="#FCF1D2"/><path d="M46 40 H34 a12 14 0 0 0 14 22 M94 40 H106 a12 14 0 0 1 -14 22" fill="none" stroke="#FCF1D2" stroke-width="5"/><rect x="64" y="76" width="12" height="16" fill="#FCF1D2"/><rect x="50" y="92" width="40" height="12" rx="3" fill="#3A1408"/><path d="M70 42 l3.5 7 l7.5 1 l-5.5 5 l1.5 7.5 l-7 -4 l-7 4 l1.5 -7.5 l-5.5 -5 l7.5 -1Z" fill="#F4941E"/>'
 };
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
